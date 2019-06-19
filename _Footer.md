@@ -1,1 +1,1 @@
-Super cool
+Useless wiki
